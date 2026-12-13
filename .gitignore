@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+*.pem
+*.key
+.npmrc
+.cache/
+coverage/
+playwright-report/
+test-results/
+preview/
+*.log
+*.zip
+.DS_Store
